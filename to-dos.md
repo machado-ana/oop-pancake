@@ -39,12 +39,12 @@ About two lessons per week, with a lighter pace over the holidays and a final we
 
 ### [Aula 03 – Classes, part 2](https://www.youtube.com/watch?v=xL8NtXDJfZs)
 
-- [ ] Encapsulation
-- [ ] `const` objects and member functions
-- [ ] `static` members
-- [ ] The `this` pointer and chained calls
-- [ ] Composition and aggregation
-- [ ] Exercises
+- [x] Encapsulation
+- [x] `const` objects and member functions
+- [x] `static` members
+- [x] The `this` pointer and chained calls
+- [x] Composition and aggregation
+- [x] Exercises
 
 ### [Aula 04 – Operator overloading, part 1](https://www.youtube.com/watch?v=SYwGA-w17JA)
 
