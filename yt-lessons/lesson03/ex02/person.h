@@ -1,4 +1,4 @@
-/* Aula 03: Classes */
+/* Lesson 03: Classes */
 
 #ifndef PERSON_H
 #define PERSON_H

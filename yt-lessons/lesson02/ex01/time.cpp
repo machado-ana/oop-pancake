@@ -1,4 +1,4 @@
-/* Aula 02: Classes */
+/* Lesson 02: Classes */
 
 #include "time.h"
 #include <cstdio>

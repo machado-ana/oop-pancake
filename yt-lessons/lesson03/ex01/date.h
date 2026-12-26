@@ -1,4 +1,4 @@
-/* Aula 03: Classes */
+/* Lesson 03: Classes */
 
 #ifndef DATE_H
 #define DATE_H

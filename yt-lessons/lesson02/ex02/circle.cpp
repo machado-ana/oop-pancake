@@ -1,4 +1,4 @@
-/* Aula 02: Classes */
+/* Lesson 02: Classes */
 
 #include "circle.h"
 #include <cstdio>
