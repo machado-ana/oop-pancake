@@ -17,9 +17,12 @@ oop-pancake/
 │   │   ├── ex01/               # Time class
 │   │   ├── ex02/               # Circle class
 │   │   └── README.md           # Lesson notes
-│   └── lesson03/               # Classes – part 2
-│       ├── ex01/               # Date class
-│       ├── ex02/               # Person class (uses Date)
+│   ├── lesson03/               # Classes – part 2
+│   │   ├── ex01/               # Date class
+│   │   ├── ex02/               # Person class (uses Date)
+│   │   └── README.md           # Lesson notes
+│   └── lesson04/               # Operator overloading – part 1
+│       ├── ex01/               # Complex class
 │       └── README.md           # Lesson notes
 ├── to-dos.md                   # Study schedule and topic checklist
 ├── LICENSE
@@ -34,6 +37,7 @@ Each lesson has its own folder (`lessonNN/`), with one subfolder per exercise (`
 | :----- | :---- | :---- |
 | 02 | Classes, part 1 | [README](./yt-lessons/lesson02/README.md) |
 | 03 | Classes, part 2 | [README](./yt-lessons/lesson03/README.md) |
+| 04 | Operator overloading, part 1 | [README](./yt-lessons/lesson04/README.md) |
 
 The full schedule and checklist for the 11 lessons are in [to-dos.md](./to-dos.md).
 
